@@ -1,0 +1,6 @@
+groq
+SpeechRecognition
+gTTS
+python-dotenv
+pyaudio
+pygame
